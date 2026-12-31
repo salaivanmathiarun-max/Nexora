@@ -2,7 +2,7 @@
 
 Based on the research paper:
 > **"Nexora: A Multi modal Explainable AI Framework for Intelligent Smart Tourism Assistance Using Context-Aware Recommendation"**  
-> *R. Rachna, A. Salai Vanmathi, VB. Rithik Balaji, and Kavya Sree.A*
+> *A. Salai Vanmathi*
 
 ---
 
